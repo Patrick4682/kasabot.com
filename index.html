@@ -4,9 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kasabot</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#111;color:#eee;text-align:center}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<meta name="description" content="Kasabot: games, apps, writing and ideas.">
+<style>
+  :root { --bg:#f7f8fa; --ink:#0f1b2d; --muted:#4b5768; --card:#ffffff; --line:#dde2ea;
+          --games:#1f4e8c; --design:#1f4e8c; --books:#1f4e8c; --now:#1f4e8c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0d131d; --ink:#e8edf4; --muted:#a2adbd; --card:#141c29; --line:#273244;
+            --games:#8ab4e8; --design:#8ab4e8; --books:#8ab4e8; --now:#8ab4e8; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width:920px; margin:0 auto; padding:0 24px; }
+  header { padding:32px 0; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; }
+  .logo { font-weight:700; font-size:1.25rem; letter-spacing:-.02em; }
+  nav a { color:var(--muted); text-decoration:none; margin-right:18px; font-size:.95rem; }
+  nav a:last-child { margin-right:0; }
+  nav a:hover, nav a:focus-visible { color:var(--ink); text-decoration:underline; }
+  h1 { font-size:clamp(2.4rem, 8vw, 4.6rem); line-height:1.05; letter-spacing:-.04em; margin:48px 0 16px; }
+  .lead { color:var(--muted); font-size:1.15rem; max-width:34em; margin:0 0 56px; }
+  .grid { display:grid; gap:18px; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); }
+  @media (max-width:420px) { .grid { grid-template-columns:1fr; } }
+  section { background:var(--card); border:1px solid var(--line); border-top:3px solid var(--accent);
+            border-radius:8px; padding:26px; }
+  h2 { margin:0 0 8px; font-size:1.5rem; letter-spacing:-.02em; }
+  section p { margin:0 0 18px; color:var(--muted); }
+  .status { color:var(--accent); font-weight:700; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; }
+  footer { color:var(--muted); font-size:.9rem; padding:56px 0 32px; }
+</style>
 </head>
 <body>
-<main><h1>Kasabot</h1><p>Coming soon.</p></main>
+<div class="wrap">
+  <header>
+    <div class="logo">Kasabot</div>
+    <nav aria-label="Sections">
+      <a href="#games">Games</a><a href="#design">Design</a><a href="#books">Books</a><a href="#now">Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Making games, apps and words.</h1>
+    <p class="lead">Kasabot is home to a small set of creative ventures. Games come first, with more on the way.</p>
+
+    <div class="grid">
+      <section id="games" style="--accent:var(--games)">
+        <h2>Kasabot Games</h2>
+        <p>Game projects, from early experiments to finished releases.</p>
+        <span class="status">In the works</span>
+      </section>
+      <section id="design" style="--accent:var(--design)">
+        <h2>Kasabot Design</h2>
+        <p>Apps, tools and other projects being built.</p>
+        <span class="status">Coming soon</span>
+      </section>
+      <section id="books" style="--accent:var(--books)">
+        <h2>Kasabot Books</h2>
+        <p>Writing services and writing projects.</p>
+        <span class="status">Coming soon</span>
+      </section>
+      <section id="now" style="--accent:var(--now)">
+        <h2>Kasabot Now</h2>
+        <p>A blog and log of ideas as they happen.</p>
+        <span class="status">First entry soon</span>
+      </section>
+    </div>
+  </main>
+
+  <footer>© 2026 Kasabot</footer>
+</div>
 </body>
 </html>
