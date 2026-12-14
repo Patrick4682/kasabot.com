@@ -34,6 +34,12 @@
   h2 { margin:0 0 8px; font-size:1.5rem; letter-spacing:-.02em; }
   section p { margin:0 0 18px; color:var(--muted); }
   .status { color:var(--accent); font-weight:700; font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; }
+  .status a, footer a { color:inherit; }
+  .blog { margin-top:56px; max-width:40em; }
+  article { border-top:1px solid var(--line); padding:22px 0; }
+  article time { color:var(--muted); font-size:.85rem; }
+  article h3 { margin:4px 0 6px; font-size:1.2rem; }
+  article p { margin:0; color:var(--muted); }
   footer { color:var(--muted); font-size:.9rem; padding:56px 0 32px; }
 </style>
 </head>
@@ -66,15 +72,25 @@
         <p>Writing services and writing projects.</p>
         <span class="status">Coming soon</span>
       </section>
-      <section id="now" style="--accent:var(--now)">
+      <section style="--accent:var(--now)">
         <h2>Kasabot Now</h2>
         <p>A blog and log of ideas as they happen.</p>
-        <span class="status">First entry soon</span>
+        <span class="status"><a href="#now">Read below</a></span>
       </section>
+    </div>
+
+    <div id="now" class="blog">
+      <h2>Kasabot Now</h2>
+      <!-- To add a post, copy an <article> block and put the newest one first. -->
+      <article>
+        <time datetime="2026-12-14">14 December 2026</time>
+        <h3>Kasabot is online</h3>
+        <p>The website is up. This is where ideas and progress on Kasabot projects will be logged.</p>
+      </article>
     </div>
   </main>
 
-  <footer>© 2026 Kasabot</footer>
+  <footer>© 2026 Kasabot · <a href="mailto:contact@kasabot.com">contact@kasabot.com</a></footer>
 </div>
 </body>
 </html>
